@@ -1,6 +1,11 @@
 
 
 <!-- ========================= HEADER ========================= -->
+<a href="https://getopenpass.dev/@Rohan-R07/badges?badge=merged"><img src="https://getopenpass.dev/badge/Rohan-R07/merged.svg" alt="6 PRs merged" width="180"></a>
+<a href="https://getopenpass.dev/@Rohan-R07/badges?badge=projects"><img src="https://getopenpass.dev/badge/Rohan-R07/projects.svg" alt="5 projects" width="180"></a>
+<a href="https://getopenpass.dev/@Rohan-R07/badges?badge=issues"><img src="https://getopenpass.dev/badge/Rohan-R07/issues.svg" alt="3 issues resolved" width="180"></a>
+
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=gradient&customColorList=12,20,24,30&text=Rohan%20R&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Software%20Engineer%20•%20Android%20Developer%20•%20Open%20Source%20Contributor&descAlignY=58" />
 </p>
@@ -55,9 +60,6 @@ My long-term vision is to become a **Product Engineer** who designs, builds, dep
 
 ---
 
-<a href="https://getopenpass.dev/@Rohan-R07/badges?badge=merged"><img src="https://getopenpass.dev/badge/Rohan-R07/merged.svg" alt="6 PRs merged" width="180"></a>
-<a href="https://getopenpass.dev/@Rohan-R07/badges?badge=projects"><img src="https://getopenpass.dev/badge/Rohan-R07/projects.svg" alt="5 projects" width="180"></a>
-<a href="https://getopenpass.dev/@Rohan-R07/badges?badge=issues"><img src="https://getopenpass.dev/badge/Rohan-R07/issues.svg" alt="3 issues resolved" width="180"></a>
 
 # 🚀 Engineering Philosophy
 
