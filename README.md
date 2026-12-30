@@ -55,6 +55,10 @@ My long-term vision is to become a **Product Engineer** who designs, builds, dep
 
 ---
 
+<a href="https://getopenpass.dev/@Rohan-R07/badges?badge=merged"><img src="https://getopenpass.dev/badge/Rohan-R07/merged.svg" alt="6 PRs merged" width="180"></a>
+<a href="https://getopenpass.dev/@Rohan-R07/badges?badge=projects"><img src="https://getopenpass.dev/badge/Rohan-R07/projects.svg" alt="5 projects" width="180"></a>
+<a href="https://getopenpass.dev/@Rohan-R07/badges?badge=issues"><img src="https://getopenpass.dev/badge/Rohan-R07/issues.svg" alt="3 issues resolved" width="180"></a>
+
 # 🚀 Engineering Philosophy
 
 > **"Software shouldn't exist just to demonstrate technology. It should solve problems that people genuinely face."**
